@@ -3,7 +3,7 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
-		<title>Vesper Cell</title>
+		<title>Lockpicking</title>
 		<style>
 html, body, #canvas {
 	margin: 0;
@@ -93,7 +93,8 @@ body {
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 
-	</head>
+	<link rel="license" href="https://godotengine.org/license/">
+</head>
 	<body>
 		<canvas id="canvas">
 			Your browser does not support the canvas tag.
@@ -104,14 +105,14 @@ body {
 		</noscript>
 
 		<div id="status">
-			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="index.png" alt="">
+			<img id="status-splash" class="show-image--false fullsize--true use-filter--true" src="index.png" alt="">
 			<progress id="status-progress"></progress>
 			<div id="status-notice"></div>
 		</div>
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":4306124,"index.wasm":37686550},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":4306300,"index.wasm":37686550},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
@@ -215,28 +216,6 @@ const engine = new Engine(GODOT_CONFIG);
 	}
 }());
 		</script>
-	<style>
-#intro{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at center,#100b06cf,#050402ee);color:#eddfc9;z-index:20;text-align:center;font:clamp(14px,2.2vh,21px)/1.5 Georgia,serif}
-#intro h1{font:normal clamp(35px,9vh,90px)/1 Georgia,serif;letter-spacing:.075em;margin:.28em 0 .48em}
-#intro small,#enter-cell{font:600 clamp(10px,1.65vh,15px) system-ui;letter-spacing:.18em;text-transform:uppercase;color:#dfb57c}
-#intro p{margin:1.1em auto;max-width:39em;padding:0 1em}
-#enter-cell{padding:1.2em 2.2em;border:1px solid #a97c48;background:#211407;cursor:pointer;margin:.5em}
-#enter-cell:hover,#enter-cell:focus{background:#402511;color:#fff1cf}
-</style>
-<div id="intro"><section>
-<small>First-person horror &nbsp; / &nbsp; Mouse + keyboard</small>
-<h1>Vesper Cell</h1>
-<p>Choose a door. Drag each pin up to align the bands.<br>Slide sideways to the hollow diamond, then release.</p>
-<p>Hold Space to glance back. Right-click to step away.<br>R to retry &nbsp; &middot; &nbsp; M to mute</p>
-<button id="enter-cell" type="button">Enter the cell</button>
-<div style="margin-top:1em;font-size:12px"><a style="color:#bfaa90" href="https://godotengine.org/license/" target="_blank" rel="noopener">Made with Godot</a></div>
-</section></div>
-<script>
-document.getElementById('enter-cell').onclick = function(){
-  document.getElementById('intro').remove();
-  document.getElementById('canvas').focus();
-};
-</script>
-</body>
+	</body>
 </html>
 
